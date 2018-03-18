@@ -23,10 +23,10 @@ The in-depth wiki is still a WOP, but for now, here is our basic list of to-do's
 
 **Creativity:**
 
--~~Have atom spawners on arms that allow you to spawn new atoms just by grabbing~~
--Have a way to upload your molecular creations
--Be able to view those creations, and others in some sort of bookshelf, or viewing area
--Add scissor tool to be able to "snip" and break bonds, without having to pull them apart
+- ~~Have atom spawners on arms that allow you to spawn new atoms just by grabbing~~
+- Have a way to upload your molecular creations
+- Be able to view those creations, and others in some sort of bookshelf, or viewing area
+- Add scissor tool to be able to "snip" and break bonds, without having to pull them apart
 
 **Game Design:**
 
@@ -46,8 +46,8 @@ The in-depth wiki is still a WOP, but for now, here is our basic list of to-do's
 
 **Water Simulation:**
 
-*Have weak springs that simulate hydrogen bonds between water molecules
-*Ability to change temperature, and therefore change the state of matter of the water
+-Have weak springs that simulate hydrogen bonds between water molecules
+-Ability to change temperature, and therefore change the state of matter of the water
 
 **Chemical Reaction:**
 
