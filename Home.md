@@ -4,10 +4,31 @@ Welcome to the Molecular_Playground wiki!
 
 To Do:
 
-Checkout UnityMol
-Checkout NanoOne
+~~Checkout UnityMol~~
+~~Checkout NanoOne~~
 
 Look at paid version of Unity to see if it gives any useful developer tools, such as an expanded profiler
+
+Bug Fixes and Improvements
+-Fix glitchiness regarding bond stubs
+-Make extra arms better designed 
+-Remove guns models and replace with cool looking molecules and bacteria
+-Improve usability and ergonomics regarding the tractor beam and grab tool
+-Add ability to form double bonds when creating custom molecules
+-Make more accurate chemical rules
+
+Creativity
+-~~Have atom spawners on arms that allow you to spawn new atoms just by grabbing~~
+-Have a way to upload your molecular creations
+-Be able to view those creations, and others in some sort of bookshelf, or viewing area
+-Add scissor tool to be able to "snip" and break bonds, without having to pull them apart
+
+Game Design
+-Perhaps add some sort of puzzle with creating new molecules, that these new molecules could solve
+-Give reward for progressing in game. New atoms unlocked? Change chemistry rules? New tools?
+
+Quantum Mechanics
+-Add protons, neutrons, electrons, and give them some functionality. Maybe even quarks?
 
 Gas Simulation
 -Breaking apart molecules on touch
@@ -21,5 +42,8 @@ Water Simulation
 
 Chemical Reaction
 -Show different steps in a chemical reaction, with all the intermediates
+
+
+
 
 
