@@ -2,7 +2,7 @@ Welcome to the Molecular_Playground wiki!
 
 The in-depth wiki is still a WOP, but for now, here is our basic list of to-do's
 
-                                  **To Do:**
+**To Do:**
 ------------------------------------------------------------------------------------------------
 
 **For Us:**
