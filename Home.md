@@ -46,8 +46,8 @@ The in-depth wiki is still a WOP, but for now, here is our basic list of to-do's
 
 **Water Simulation:**
 
--Have weak springs that simulate hydrogen bonds between water molecules
--Ability to change temperature, and therefore change the state of matter of the water
+*Have weak springs that simulate hydrogen bonds between water molecules
+*Ability to change temperature, and therefore change the state of matter of the water
 
 **Chemical Reaction:**
 
