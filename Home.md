@@ -16,7 +16,7 @@ The in-depth wiki is still a WOP, but for now, here is our basic list of to-do's
 
 - Fix glitchiness regarding bond stubs
 - Make extra arms better designed 
-- Remove guns models and replace with cool looking molecules and bacteria
+- ~~Remove guns models and replace with cool looking molecules and bacteria~~
 - Improve usability and ergonomics regarding the tractor beam and grab tool
 - Add ability to form double bonds when creating custom molecules
 - Make more accurate chemical rules
