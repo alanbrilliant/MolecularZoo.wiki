@@ -14,9 +14,11 @@ The in-depth wiki is still a WOP, but for now, here is our basic list of to-do's
 
 **Bug Fixes and Improvements:**
 
-- Fix glitchiness regarding bond stubs
+- ~~Fix glitchiness regarding bond stubs~~
+- Add a way for naturally forming molecules to be detected
 - Make extra arms better designed 
 - ~~Remove guns models and replace with cool looking molecules and bacteria~~
+- ~~Add better textures~~
 - Improve usability and ergonomics regarding the tractor beam and grab tool
 - Add ability to form double bonds when creating custom molecules
 - Make more accurate chemical rules
